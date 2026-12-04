@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-getmattered",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for the GetMattered developer API: score resumes, search jobs and list applications",
 	"license": "MIT",
 	"homepage": "https://github.com/getmattered/n8n-nodes-getmattered#readme",
